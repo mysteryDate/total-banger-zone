@@ -1,5 +1,35 @@
 [
   {
+    "type": "spotify",
+    "id": "784k9MLp8Sce2hcItg5eaL",
+    "subtype": "track",
+    "title": "Agrim Agadez",
+    "artist": null,
+    "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b56ceb8f2053a1c0abf5cef9",
+    "embedUrl": null,
+    "streamUrl": null,
+    "audioUrl": null,
+    "user": "profiled! by the yeast police",
+    "postedAt": "2026-12-03T20:21:25.347000+00:00",
+    "messageId": "1578144147846598687",
+    "originalUrl": "https://open.spotify.com/track/784k9MLp8Sce2hcItg5eaL?si=TN0b6kYrQ9y0Ma35cZqgjQ&utm_source=copy-link"
+  },
+  {
+    "type": "bandcamp",
+    "id": "alchemicalsisters/this-is-how-it-should-be-done",
+    "subtype": null,
+    "title": "This is How it Should Be Done",
+    "artist": "Alchemical Sisters",
+    "thumbnailUrl": "https://f4.bcbits.com/img/a0547398440_5.jpg",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=4029564571/size=large/tracklist=false/artwork=small/",
+    "streamUrl": "https://t4.bcbits.com/stream/528fc592209be125ead75b24115e9f5d/mp3-128/4029564571?p=0&ts=1796454720&t=77594a8abe576be7be5d748259a507de86bdc31a&token=1796454720_d3efbf136df895b2249ba6223fb6437a97b4838e",
+    "audioUrl": null,
+    "user": "christicular torsion",
+    "postedAt": "2026-12-03T19:00:40.246000+00:00",
+    "messageId": "1578123826020221209",
+    "originalUrl": "https://alchemicalsisters.bandcamp.com/track/this-is-how-it-should-be-done"
+  },
+  {
     "type": "youtube",
     "id": "0pZuyhWZUkg",
     "subtype": null,
