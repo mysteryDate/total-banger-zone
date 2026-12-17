@@ -757,6 +757,23 @@
       audio.addEventListener('pause', () => { navigator.mediaSession.playbackState = 'paused'; });
     }
 
+    // Mobile browsers only let an <audio> play without a tap if that same element was started by a tap before.
+    const mainAudio = document.createElement('audio');
+    mainAudio.id = 'main-audio';
+    mainAudio.controls = true;
+    mainAudio.addEventListener('ended', () => nextTrack());
+    attachAudioToMediaSession(mainAudio);
+
+    function playNativeAudio(container, track, src) {
+      container.innerHTML = `
+        <div class="native-player">
+          ${track.thumbnailUrl ? `<img src="${escHtml(track.thumbnailUrl)}" class="player-art">` : ''}
+        </div>`;
+      container.querySelector('.native-player').appendChild(mainAudio);
+      mainAudio.src = src;
+      mainAudio.play().catch(() => { });
+    }
+
     // ── Playback ──
     function playTrack(index) {
       if (index < 0 || index >= queue.length) return;
@@ -799,17 +816,11 @@
         ytPlayer.destroy();
         ytPlayer = null;
       }
+      mainAudio.pause();
 
       // Self-hosted audio path — native <audio> for any track with a downloaded file
       if (track.audioUrl) {
-        container.innerHTML = `
-        <div class="native-player">
-          ${track.thumbnailUrl ? `<img src="${escHtml(track.thumbnailUrl)}" class="player-art">` : ''}
-          <audio id="main-audio" autoplay controls src="${escHtml(track.audioUrl)}"></audio>
-        </div>`;
-        const mainAudio = document.getElementById('main-audio');
-        mainAudio.addEventListener('ended', () => nextTrack());
-        attachAudioToMediaSession(mainAudio);
+        playNativeAudio(container, track, track.audioUrl);
       } else if (track.type === 'youtube') {
         if (typeof YT !== 'undefined' && YT.Player) {
           container.innerHTML = `<div id="yt-player"></div>`;
@@ -837,14 +848,7 @@
         }
       } else if (track.type === 'bandcamp') {
         if (track.streamUrl) {
-          container.innerHTML = `
-        <div class="native-player">
-          ${track.thumbnailUrl ? `<img src="${escHtml(track.thumbnailUrl)}" class="player-art">` : ''}
-          <audio id="main-audio" autoplay controls src="${escHtml(track.streamUrl)}"></audio>
-        </div>`;
-          const bcAudio = document.getElementById('main-audio');
-          bcAudio.addEventListener('ended', () => nextTrack());
-          attachAudioToMediaSession(bcAudio);
+          playNativeAudio(container, track, track.streamUrl);
         } else {
           // Fallback to iframe embed if no stream URL
           const embedSrc = track.embedUrl || `https://bandcamp.com/EmbeddedPlayer/track=${track.id}/size=large/bgcol=222222/linkcol=1da0c3/tracklist=false/transparent=true/`;
