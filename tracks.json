@@ -1,5 +1,35 @@
 [
   {
+    "type": "spotify",
+    "id": "67nqYhvjDyJXGD64937Lw3",
+    "subtype": "album",
+    "title": "The Beach Boys' Christmas Album",
+    "artist": null,
+    "thumbnailUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0208c270b3ef1602ff84ed2c05",
+    "embedUrl": null,
+    "streamUrl": null,
+    "audioUrl": null,
+    "user": "profiled! by the yeast police",
+    "postedAt": "2026-12-21T17:44:27.406000+00:00",
+    "messageId": "1584627627719659571",
+    "originalUrl": "https://open.spotify.com/album/67nqYhvjDyJXGD64937Lw3?si=YDKO_JEZRb6YtXcZZiomzw&utm_source=copy-link"
+  },
+  {
+    "type": "youtube",
+    "id": "1sb4edg6IEM",
+    "subtype": null,
+    "title": "Bob Dylan - Must Be Santa (Lyrics)",
+    "artist": "Christmas Chill Songs",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1sb4edg6IEM/hqdefault.jpg",
+    "embedUrl": null,
+    "streamUrl": null,
+    "audioUrl": null,
+    "user": "Bair Of Jeans",
+    "postedAt": "2026-12-21T17:41:57.522000+00:00",
+    "messageId": "1584626999060865188",
+    "originalUrl": "https://www.youtube.com/watch?v=1sb4edg6IEM"
+  },
+  {
     "type": "youtube",
     "id": "-f0xfjx1_Gc",
     "subtype": null,
