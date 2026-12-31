@@ -1,5 +1,20 @@
 [
   {
+    "type": "bandcamp",
+    "id": "bunnieskissing/you-talk-in-your-sleep",
+    "subtype": null,
+    "title": "you talk in your sleep",
+    "artist": "bunnies kissing",
+    "thumbnailUrl": "https://f4.bcbits.com/img/a1548632819_5.jpg",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1869698329/size=large/tracklist=false/artwork=small/",
+    "streamUrl": "https://t4.bcbits.com/stream/ca94031231955eff3832a3df0aee8e2f/mp3-128/1869698329?p=0&ts=1798822542&t=b5e07a3be8cded2936effdb6ee24d91c7f700575&token=1798822542_b5df5aee93705ab7ac2bb91d342c5ff955499f0f",
+    "audioUrl": null,
+    "user": "profiled! by the yeast police",
+    "postedAt": "2026-12-31T16:55:07.995000+00:00",
+    "messageId": "1588239093706391632",
+    "originalUrl": "https://bunnieskissing.bandcamp.com/track/you-talk-in-your-sleep"
+  },
+  {
     "type": "youtube",
     "id": "UAv1qZnYAwY",
     "subtype": null,
